@@ -20,7 +20,8 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Screenshot
 
-![[Pasted image 20260822183642.png]]
+<img width="1512" height="828" alt="image" src="https://github.com/user-attachments/assets/b796792e-93c8-4000-9bf7-80eea044057e" />
+
 ### Links
 
 - Solution URL: https://github.com/gmansoain/responsive-qr-code-component.git
