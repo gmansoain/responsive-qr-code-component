@@ -1,0 +1,87 @@
+/* FONTS */
+/* outfit-regular - latin */
+
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/outfit-v15-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* outfit-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/outfit-v15-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+
+
+:root {
+    --primary-color: hsl(212, 45%, 89%);
+    --secondary-color: hsl(218, 44%, 22%);
+    --tertiary-color: hsl(216, 15%, 48%);
+    --white-color: hsl(0, 0%, 100%);
+    --radius-md: 2rem;
+    --radius-sm: 1rem;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.5rem;
+    background-color: var(--primary-color);
+}
+
+.container {
+    min-height: 100dvh;
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.qr-code {
+    max-width: 31rem;
+    padding: 1.6rem 1.6rem 4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    background-color: var(--white-color);
+    border: none;
+    border-radius: var(--radius-md);
+}
+
+.qr-code img {
+    width: 100%;
+    height: auto;              /* ← let height follow the width, keep it square */
+    border-radius: var(--radius-sm)
+}
+
+.qr-code h1 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+    padding: 0 1rem;    
+}
+
+.qr-code p {
+    text-align: center;
+    color: var(--tertiary-color);
+    padding: 0 1rem;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
