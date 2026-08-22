@@ -123,7 +123,7 @@ I used **Claude** as a mentor throughout this challenge, guided by the project's
 
 ## Author
 
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
+- Frontend Mentor - [@gmansoain](https://www.frontendmentor.io/profile/gmansoain)
 
 ## Acknowledgments
 
